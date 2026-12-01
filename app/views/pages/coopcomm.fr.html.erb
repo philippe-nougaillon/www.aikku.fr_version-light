@@ -1,27 +1,22 @@
-<section class="text-center reveal delay-1 m-8 md:m-30 flex flex-col lg:flex-row items-center gap-6 md:gap-16">
-  <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
-
-    <div class="flex-1 text-center lg:text-left">
-
+<section class="w-full overflow-hidden text-center reveal delay-1 px-6 py-10 md:px-16 md:py-24 lg:px-28 flex flex-col lg:flex-row items-center gap-8 md:gap-16">
+  <div class="w-full min-w-0 flex-1 text-center lg:text-left reveal">
     
+    <h1 class="text-4xl md:text-7xl text-secondary mb-8 leading-tight italic tracking-tight">
+      <%= title "Coopération Intercommunale" %>
+    </h1>
 
-      <h1 class=" text-5xl md:text-7xl text-secondary mb-8 leading-tight italic tracking-tight">
-        <%= title "Coopération Intercommunale" %>
-      </h1>
+    <p class="text-lg sm:text-xl lg:text-2xl text-gray-600 mb-6 leading-relaxed text-justify font-semibold">
+      La solution pour optimiser la
+      <span class="text-secondary">Coop</span>ération inter<span class="text-secondary">Comm</span>unale (EPCI).
+    </p>
 
-      <p class="text-xl lg:text-2xl text-gray-700 mb-4 font-semibold">
-        La solution pour optimiser la
-        <span class="text-secondary ">Coop</span>ération inter<span class="text-secondary ">Comm</span>unale (EPCI).
-      </p>
+    <p class="text-base sm:text-lg text-gray-500 leading-relaxed text-justify font-semibold">
+      Une <span class="font-semibold">plateforme collaborative souveraine</span> qui centralise,
+      via un guichet unique, le partage de compétences, le prêt d'équipements lourds
+      et la refacturation administrative.
+    </p>
 
-      <p class="leading-relaxed mb-8 text-lg">
-        Une <span class="font-semibold">plateforme collaborative souveraine</span> qui centralise,
-        via un guichet unique, le partage de compétences, le prêt d'équipements lourds
-        et la refacturation administrative.
-      </p>
-
-          
-    </div>
+  </div>
 
     <div class="flex-1 w-full max-w-xl flex justify-center">
       <%= image_tag "aibbo-coopcomm.svg",
@@ -31,7 +26,6 @@
             style: "filter: drop-shadow(0 18px 14px rgba(15, 23, 42, 0.18));" %>
     </div>
 
-  </div>
 </section>
 
 <div class="footer-wave">
@@ -86,32 +80,37 @@
           <span class="text-gradient">aïbbo vous répond.</span>
         </p>
 
-        <p class="text-gray-300 leading-relaxed lg:text-justify">
+        <p class="text-gray-300 leading-relaxed text-justify">
           aïbbo est votre assistant IA. Il permet de requêter, d'analyser et de synthétiser
           votre base de données pour que vous n'ayez pas à chercher par vous-même.
         </p>
       </div>
 
-      <div class="w-3/5 min-w-0 flex flex-col gap-4">
+      
 
-        <div class="self-end max-w-[16rem]">
-          <div class="rounded-2xl rounded-br-sm bg-[#51c7fd] px-5 py-3 text-sm font-semibold text-[#1f1f3d]">
+     <div class="w-full lg:w-3/5 min-w-0 flex flex-col gap-4">
+
+        <div class="self-start max-w-[16rem]">
+          <div class="rounded-3xl rounded-bl-sm bg-[#51c7fd] px-5 py-3 text-sm font-semibold text-[#1f1f3d]">
             Combien d'interventions ont été terminées ce mois-ci ?
           </div>
-          <span class="mt-1 block text-right text-xs text-gray-400">Responsable technique</span>
+          <span class="mt-1 block text-left text-xs text-gray-400">Responsable technique</span>
         </div>
 
-        <div class="flex items-end gap-3">
-          <div class="shrink-0" style="width: clamp(80px, 12vw, 140px);">
-            <%= image_tag "aibbo-hello.svg", alt: "aïbbo", class: "block", style: "width: 100%; height: auto;" %>
-          </div>
-          <div class="max-w-[16rem] items-start">
-            <div class="rounded-2xl rounded-bl-sm bg-white px-5 py-3 text-sm font-semibold text-[#1f1f3d]">
+        <div class="self-end flex items-end flex-row lg:items-start gap-3">
+          
+          <div class="max-w-[16rem] self-start">
+            <div class="rounded-3xl rounded-br-sm bg-white px-5 py-3 text-sm font-semibold text-[#1f1f3d]">
               42 interventions terminées.<br>
               8 à prévoir la semaine prochaine.
             </div>
-            <span class="mt-1 block text-xs text-gray-400">aïbbo</span>
+            <span class="mt-1 block text-xs text-right text-gray-400">aïbbo</span>
           </div>
+
+          <div class="shrink-0" style="width: clamp(80px, 12vw, 140px);">
+            <%= image_tag "aibbo-hello.svg", alt: "aïbbo", class: "block w-full h-auto" %>
+          </div>
+
         </div>
 
       </div>

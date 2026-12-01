@@ -4,4 +4,4 @@
 //= link_tree ../../../vendor/javascript .js
 //= link_tree ../builds
 //= link favicon/site.webmanifest
-//  link_tree ../videos
+//  link_tree ../videos//= link_tree ../builds
