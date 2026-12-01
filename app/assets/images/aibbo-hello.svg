@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 450 580" width="450" height="580">
+  <title>aïbbo</title>
+  <defs>
+    <linearGradient id="screenShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="0.46" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="4.5" cy="4.5" r="2.2" fill="#51c7fd"/>
+    </pattern>
+  </defs>
+  <ellipse cx="228" cy="560" rx="118" ry="17" fill="#5E1A8E" opacity="0.15"/>
+  <rect x="180" y="482" width="34" height="46" rx="6" fill="#4A1475"/>
+  <rect x="242" y="482" width="34" height="46" rx="6" fill="#4A1475"/>
+  <ellipse cx="192" cy="536" rx="36" ry="20" fill="#5E1A8E"/>
+  <ellipse cx="264" cy="536" rx="36" ry="20" fill="#5E1A8E"/>
+  <!-- Bras gauche (baissé) -->
+  <rect x="102" y="350" width="30" height="125" rx="14" fill="#5E1A8E"/>
+  <rect x="102" y="454" width="30" height="9" rx="3" fill="#3BB0DD"/>
+  <circle cx="108" cy="490" r="26" fill="#F2F0F6" stroke="#5E1A8E" stroke-width="4"/>
+  <!-- Bras droit (levé : il dit bonjour) -->
+  <g transform="rotate(-130 339 362)">
+    <rect x="324" y="350" width="30" height="125" rx="14" fill="#5E1A8E"/>
+    <rect x="324" y="454" width="30" height="9" rx="3" fill="#3BB0DD"/>
+    <circle cx="348" cy="490" r="26" fill="#F2F0F6" stroke="#5E1A8E" stroke-width="4"/>
+  </g>
+  <!-- Traits de mouvement "coucou" -->
+  <path d="M452 218 Q470 226 476 246" fill="none" stroke="#3BB0DD" stroke-width="6" stroke-linecap="round"/>
+  <path d="M466 196 Q492 208 500 236" fill="none" stroke="#3BB0DD" stroke-width="6" stroke-linecap="round"/>
+  <rect x="130" y="322" width="196" height="180" rx="56" fill="#5E1A8E"/>
+  <circle cx="119" cy="356" r="19" fill="#4A1475"/>
+  <circle cx="337" cy="356" r="19" fill="#4A1475"/>
+  <rect x="200" y="310" width="56" height="22" rx="4" fill="#4A1475"/>
+  <rect x="175" y="360" width="106" height="102" rx="24" fill="#F2F0F6"/>
+  <rect x="202" y="384" width="50" height="50" rx="6" fill="#3CAFD8" transform="rotate(45 227 409)"/>
+  <rect x="215.2" y="397.2" width="23.6" height="23.6" rx="3" fill="#8AD0E8" transform="rotate(45 227 409)"/>
+  <rect x="223" y="66" width="11" height="62" rx="5" fill="#5E1A8E"/>
+  <rect x="216" y="42" width="25" height="25" rx="4" fill="#3BB0DD" transform="rotate(45 228.5 54.5)"/>
+  <rect x="74" y="192" width="30" height="58" rx="9" fill="#5E1A8E"/>
+  <rect x="80" y="214" width="9" height="15" rx="4.5" fill="#8FD3F0"/>
+  <rect x="352" y="192" width="30" height="58" rx="9" fill="#5E1A8E"/>
+  <rect x="367" y="214" width="9" height="15" rx="4.5" fill="#8FD3F0"/>
+  <rect x="99" y="124" width="258" height="192" rx="70" fill="#F2F0F6" stroke="#5E1A8E" stroke-width="12"/>
+  <rect x="128" y="150" width="200" height="140" rx="42" fill="#262338"/>
+  <rect x="128" y="150" width="200" height="140" rx="42" fill="url(#screenShine)"/>
+  <ellipse cx="162" cy="249" rx="16" ry="10" fill="#8B2552" opacity="0.85"/>
+  <ellipse cx="294" cy="249" rx="16" ry="10" fill="#8B2552" opacity="0.85"/>
+  <ellipse cx="191.5" cy="209.5" rx="13.5" ry="20.5" fill="#3BB0DD"/>
+  <ellipse cx="262.5" cy="209.5" rx="13.5" ry="20.5" fill="#3BB0DD"/>
+  <circle cx="186" cy="200.5" r="5.5" fill="#FFFFFF"/>
+  <circle cx="257" cy="200.5" r="5.5" fill="#FFFFFF"/>
+  <path d="M196 242 Q228 274 260 242" fill="none" stroke="#3BB0DD" stroke-width="7" stroke-linecap="round"/>
+</svg>

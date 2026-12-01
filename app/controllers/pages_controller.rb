@@ -21,7 +21,6 @@ class PagesController < ApplicationController
             { icon: "gears", title: "Workflow", text: "Automatisation des processus et notifications intelligentes à chaque changement d'état." },
             { icon: "message", title: "Messagerie instantanée", text: "Communication directe entre managers et agents avec modération intégrée." },
             { icon: "bell", title: "Notifications et alertes", text: "Alertes automatiques par e-mail ou WhatsApp pour informer toutes les parties prenantes." },
-            { icon: "robot", title: "Prévision d'intervention (IA)", text: "Une intelligence artificielle suggère les interventions à prévoir selon l'historique." }
           ]
     elsif params[:locale]=="en"
         @features = [
@@ -33,7 +32,6 @@ class PagesController < ApplicationController
           { icon: "gears", title: "Workflow", text: "  Each operation moves from one state to another through predefined actions. Some actions automatically trigger notifications." },
           { icon: "message", title: "Instant messaging", text: "  A real-time communication space allows managers to directly interact with agents, with built-in moderation features." },
           { icon: "bell", title: "Notifications and alerts", text: "Certain state changes trigger email or WhatsApp notifications to keep all stakeholders informed." },
-          { icon: "robot", title: "Intervention forecasting (AI)", text: " Based on previous operations, artificial intelligence suggests upcoming interventions to plan." }
         ]
     end
     
