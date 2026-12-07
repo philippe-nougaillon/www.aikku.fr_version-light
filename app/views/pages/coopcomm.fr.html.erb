@@ -47,9 +47,10 @@
       </p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-      <% @features.each do |f| %>
-        <div class="group p-10 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-[#51c7fd]/50 transition-all duration-300">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <% @features.each_with_index do |f, index| %>
+        <% is_last_odd = (index == @features.size - 1) && @features.size.odd? %>
+        <div class="<%= 'md:col-span-2 lg:col-span-1' if is_last_odd %> group p-10 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-[#51c7fd]/50 transition-all duration-300">
           <div class="flex flex-row items-center gap-2 mb-2">
             <div class="w-14 h-14 shrink-0 flex items-center justify-center rounded-2xl bg-[#51c7fd]/10 group-hover:scale-110 group-hover:bg-[#51c7fd] transition-all duration-300">
               <%= icon(f[:icon], class: "text-2xl text-[#51c7fd] group-hover:text-[#1f1f3d]") %>
