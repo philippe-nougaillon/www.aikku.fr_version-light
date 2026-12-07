@@ -12,10 +12,10 @@ class PagesController < ApplicationController
   def coopcomm
     if params[:locale] == "fr"
       @features = [
-        { icon: "handyman", title: "Interventions", text: "L'adhérent émet une demande, l'équipe locale se rend sur place et enregistre l'intervention. Une fois terminée, l'adhérent la valide ou donne son avis." },
+        { icon: "handyman", title: "Interventions", text: "L'adhérent émet une demande, l'équipe locale se rend sur place et enregistre l'intervention. Une fois terminée, l'adhérent la valide et donne son avis." },
         { icon: "qrcode", title: "Pointage par QR Code", text: "Pour les interventions récurrentes, générez un QR code depuis un modèle. Un scan démarre la mission, un second la termine." },
         { icon: "boxes", title: "Gestion des actifs et des absences", text: "Suivi de l'inventaire et des prêts, avec la trace de chaque utilisation. Bloque l'attribution à un agent absent." },
-        { icon: "chart", title: "Maîtrise budgétaire", text: "Un tableau de bord permet aux adhérents et aux managers de visualiser des indicateurs d'activité, tels que le nombre d'interventions, le temps réalisé et les agents actifs." },
+        { icon: "chart", title: "Maîtrise budgétaire", text: "Un tableau de bord permettant aux adhérents et managers de visualiser des indicateurs d'activité, tels que le nombre d'interventions, le temps réalisé et les agents actifs." },
         { icon: "doc", title: "CRM", text: "En un clic, un devis devient une commande, puis une facture, avec signature électronique." },
         { icon: "users", title: "Adhérents", text: "Crée et/ou suit les interventions de son périmètre, valide ou refuse une intervention terminée. Signe les cotations." },
         { icon: "user-check", title: "Agents et managers", text: "Les agents consultent leurs interventions, renseignent leur réalisation et gèrent leur pointage (si activé), tandis que les managers organisent les ressources de leurs services et suivent l'activité globale." },
