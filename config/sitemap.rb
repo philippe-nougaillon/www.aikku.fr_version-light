@@ -1,20 +1,20 @@
 # frozen_string_literal: true
 
 # Set the host name for URL creation
-SitemapGenerator::Sitemap.default_host = "https://www.aikku.eu"
+SitemapGenerator::Sitemap.default_host = 'https://www.aikku.eu'
 SitemapGenerator::Sitemap.compress = false
 SitemapGenerator::Sitemap.create do
   add root_path(locale: :fr)
   add root_path(locale: :en)
+
+  add aikku_ia_path(locale: :fr)
+  add aikku_ia_path(locale: :en)
 
   add aikku_plann_path(locale: :fr)
   add aikku_plann_path(locale: :en)
 
   add coopcomm_path(locale: :fr)
   add coopcomm_path(locale: :en)
-
-  add aikku_ia_path(locale: :fr)
-  add aikku_ia_path(locale: :en)
 
   add presto_facto_path(locale: :fr)
   add presto_facto_path(locale: :en)
